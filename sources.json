@@ -1,0 +1,165 @@
+{
+  "accessed_on": "2026-07-24",
+  "sources": [
+    {
+      "id": "GH-SPECKIT-README",
+      "title": "github/spec-kit",
+      "organization": "GitHub",
+      "type": "official-repository",
+      "url": "https://github.com/github/spec-kit",
+      "supports": ["Spec Kit definition", "installation entrypoint", "workflow overview"]
+    },
+    {
+      "id": "GH-SPECKIT-INSTALL",
+      "title": "Spec Kit Installation",
+      "organization": "GitHub",
+      "type": "official-documentation",
+      "url": "https://github.com/github/spec-kit/blob/main/docs/installation.md",
+      "supports": ["Python requirement", "uv installation", "verification"]
+    },
+    {
+      "id": "GH-SPECKIT-QUICKSTART",
+      "title": "Spec Kit Quick Start",
+      "organization": "GitHub",
+      "type": "official-documentation",
+      "url": "https://github.com/github/spec-kit/blob/main/docs/quickstart.md",
+      "supports": ["initialization", "short workflow", "full workflow"]
+    },
+    {
+      "id": "GH-SPECKIT-CORE",
+      "title": "Spec Kit Core Reference",
+      "organization": "GitHub",
+      "type": "official-documentation",
+      "url": "https://github.com/github/spec-kit/blob/main/docs/reference/core.md",
+      "supports": ["commands", "artifacts", "convergence"]
+    },
+    {
+      "id": "GH-SPECKIT-INTEGRATIONS",
+      "title": "Spec Kit AI Agent Integrations",
+      "organization": "GitHub",
+      "type": "official-documentation",
+      "url": "https://github.com/github/spec-kit/blob/main/docs/reference/integrations.md",
+      "supports": ["Codex integration key", ".agents/skills", "$speckit-* invocation"]
+    },
+    {
+      "id": "OPENAI-CODEX-BEST",
+      "title": "Codex Best Practices",
+      "organization": "OpenAI",
+      "type": "official-documentation",
+      "url": "https://learn.chatgpt.com/guides/best-practices.md",
+      "supports": ["prompting", "planning", "AGENTS.md", "verification", "skills", "MCP"]
+    },
+    {
+      "id": "OPENAI-AGENTS-MD",
+      "title": "AGENTS.md",
+      "organization": "OpenAI",
+      "type": "official-documentation",
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+      "supports": ["durable repository guidance", "instruction scope"]
+    },
+    {
+      "id": "OPENAI-CODEX-CONFIG",
+      "title": "Codex Configuration",
+      "organization": "OpenAI",
+      "type": "official-documentation",
+      "url": "https://learn.chatgpt.com/docs/config-file/config-basic",
+      "supports": ["config.toml", "sandbox", "approval mode"]
+    },
+    {
+      "id": "MS-DOTNET10",
+      "title": "What's new in .NET 10",
+      "organization": "Microsoft",
+      "type": "official-documentation",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview",
+      "supports": [".NET 10 LTS", "SDK 10"]
+    },
+    {
+      "id": "MS-ASPNET10",
+      "title": "What's new in ASP.NET Core in .NET 10",
+      "organization": "Microsoft",
+      "type": "official-documentation",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/release-notes/aspnetcore-10.0?view=aspnetcore-10.0",
+      "supports": ["ASP.NET Core 10 behavior", "authentication and authorization"]
+    },
+    {
+      "id": "MS-EF10",
+      "title": "What's New in EF Core 10",
+      "organization": "Microsoft",
+      "type": "official-documentation",
+      "url": "https://learn.microsoft.com/en-us/ef/core/what-is-new/ef-core-10.0/whatsnew",
+      "supports": ["EF Core 10 LTS", ".NET 10 requirement"]
+    },
+    {
+      "id": "MS-SQLITE",
+      "title": "SQLite Database Provider",
+      "organization": "Microsoft",
+      "type": "official-documentation",
+      "url": "https://learn.microsoft.com/en-us/ef/core/providers/sqlite/",
+      "supports": ["Microsoft.EntityFrameworkCore.Sqlite"]
+    },
+    {
+      "id": "MS-IDENTITY",
+      "title": "Introduction to Identity on ASP.NET Core",
+      "organization": "Microsoft",
+      "type": "official-documentation",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/security/authentication/identity?view=aspnetcore-10.0",
+      "supports": ["Razor Pages Identity", "authentication"]
+    },
+    {
+      "id": "MS-RAZOR-AUTHZ",
+      "title": "Razor Pages authorization conventions",
+      "organization": "Microsoft",
+      "type": "official-documentation",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/razor-pages/security/authorization/conventions?view=aspnetcore-10.0",
+      "supports": ["AuthorizeFolder", "admin route protection"]
+    },
+    {
+      "id": "PAPER-EARS",
+      "title": "Easy Approach to Requirements Syntax (EARS)",
+      "organization": "IEEE RE / University of Manchester",
+      "type": "peer-reviewed",
+      "url": "https://research.manchester.ac.uk/en/publications/easy-approach-to-requirements-syntax-ears/",
+      "supports": ["EARS patterns", "ambiguity reduction"]
+    },
+    {
+      "id": "STD-ISO-29148",
+      "title": "ISO/IEC/IEEE 29148:2018 Requirements engineering",
+      "organization": "ISO/IEC/IEEE",
+      "type": "standard",
+      "url": "https://www.iso.org/standard/72089.html",
+      "supports": ["requirements lifecycle", "requirements information items"]
+    },
+    {
+      "id": "PAPER-QUICKCHECK",
+      "title": "QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs",
+      "organization": "ACM ICFP",
+      "type": "peer-reviewed",
+      "url": "https://www.cis.upenn.edu/~bcpierce/courses/552-2008/resources/icfp-quickcheck.pdf",
+      "supports": ["property-based testing", "generated test data"]
+    },
+    {
+      "id": "PAPER-LOST-MIDDLE",
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "organization": "TACL / ACL Anthology",
+      "type": "peer-reviewed",
+      "url": "https://aclanthology.org/2024.tacl-1.9/",
+      "supports": ["position sensitivity in long context", "context utilization limits"]
+    },
+    {
+      "id": "MCP-ARCH",
+      "title": "Model Context Protocol Architecture",
+      "organization": "Model Context Protocol",
+      "type": "official-specification",
+      "url": "https://modelcontextprotocol.io/specification/2025-06-18/architecture",
+      "supports": ["host-client-server", "capability negotiation", "security boundaries"]
+    },
+    {
+      "id": "NIST-SSDF",
+      "title": "Secure Software Development Framework (SSDF) Version 1.1",
+      "organization": "NIST",
+      "type": "standard-guidance",
+      "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "supports": ["secure development practices", "SDLC integration"]
+    }
+  ]
+}

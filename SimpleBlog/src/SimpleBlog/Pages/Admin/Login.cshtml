@@ -1,0 +1,38 @@
+@page
+@model SimpleBlog.Pages.Admin.LoginModel
+@{
+    ViewData["Title"] = "ورود مدیر";
+}
+
+<div class="form-shell narrow">
+    <p class="eyebrow">پنل مدیریت</p>
+    <h1>ورود مدیر</h1>
+    @if (!Model.IsConfigured)
+    {
+        <div class="alert alert-warning">
+            حساب مدیر هنوز در user-secrets یا environment پیکربندی نشده است.
+        </div>
+    }
+    <form method="post" asp-route-returnUrl="@Model.ReturnUrl">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="mb-3">
+            <label asp-for="Input.Email" class="form-label"></label>
+            <input asp-for="Input.Email" class="form-control" autocomplete="username" />
+            <span asp-validation-for="Input.Email" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Input.Password" class="form-label"></label>
+            <input asp-for="Input.Password" class="form-control" autocomplete="current-password" />
+            <span asp-validation-for="Input.Password" class="text-danger"></span>
+        </div>
+        <div class="form-check mb-3">
+            <input asp-for="Input.RememberMe" class="form-check-input" />
+            <label asp-for="Input.RememberMe" class="form-check-label"></label>
+        </div>
+        <button type="submit" class="btn btn-primary">ورود</button>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,19 @@
+@page
+@model SimpleBlog.Pages.Admin.CreateModel
+@{
+    ViewData["Title"] = "نوشته تازه";
+}
+
+<div class="form-shell">
+    <p class="eyebrow">پنل مدیریت</p>
+    <h1>نوشته تازه</h1>
+    <form method="post">
+        <partial name="_PostForm" model="Model.Input" />
+        <button type="submit" class="btn btn-primary">ذخیره</button>
+        <a asp-page="/Admin/Index" class="btn btn-link">انصراف</a>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

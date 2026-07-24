@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|g:\\ssd\\before\\book-companion\\simpleblog\\src\\simpleblog\\models\\postinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|solutionrelative:src\\simpleblog\\models\\postinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|g:\\ssd\\before\\book-companion\\simpleblog\\src\\simpleblog\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|solutionrelative:src\\simpleblog\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|g:\\ssd\\before\\book-companion\\simpleblog\\src\\simpleblog\\data\\jsonpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|solutionrelative:src\\simpleblog\\data\\jsonpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|g:\\ssd\\before\\book-companion\\simpleblog\\src\\simpleblog\\data\\ipostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|solutionrelative:src\\simpleblog\\data\\ipostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|g:\\ssd\\before\\book-companion\\simpleblog\\src\\simpleblog\\data\\blogstoreoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6927612C-CCBC-42F4-2D87-42129DF3AD95}|src\\SimpleBlog\\SimpleBlog.csproj|solutionrelative:src\\simpleblog\\data\\blogstoreoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PostInput.cs",
+              "DocumentMoniker": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Models\\PostInput.cs",
+              "RelativeDocumentMoniker": "src\\SimpleBlog\\Models\\PostInput.cs",
+              "ToolTip": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Models\\PostInput.cs",
+              "RelativeToolTip": "src\\SimpleBlog\\Models\\PostInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T13:30:16.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Post.cs",
+              "DocumentMoniker": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "src\\SimpleBlog\\Models\\Post.cs",
+              "ToolTip": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Models\\Post.cs",
+              "RelativeToolTip": "src\\SimpleBlog\\Models\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T13:30:15.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JsonPostRepository.cs",
+              "DocumentMoniker": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Data\\JsonPostRepository.cs",
+              "RelativeDocumentMoniker": "src\\SimpleBlog\\Data\\JsonPostRepository.cs",
+              "ToolTip": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Data\\JsonPostRepository.cs",
+              "RelativeToolTip": "src\\SimpleBlog\\Data\\JsonPostRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T13:30:12.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPostRepository.cs",
+              "DocumentMoniker": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Data\\IPostRepository.cs",
+              "RelativeDocumentMoniker": "src\\SimpleBlog\\Data\\IPostRepository.cs",
+              "ToolTip": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Data\\IPostRepository.cs",
+              "RelativeToolTip": "src\\SimpleBlog\\Data\\IPostRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA+wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T13:30:08.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BlogStoreOptions.cs",
+              "DocumentMoniker": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Data\\BlogStoreOptions.cs",
+              "RelativeDocumentMoniker": "src\\SimpleBlog\\Data\\BlogStoreOptions.cs",
+              "ToolTip": "G:\\SSD\\Before\\Book-Companion\\SimpleBlog\\src\\SimpleBlog\\Data\\BlogStoreOptions.cs",
+              "RelativeToolTip": "src\\SimpleBlog\\Data\\BlogStoreOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T13:30:05.35Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

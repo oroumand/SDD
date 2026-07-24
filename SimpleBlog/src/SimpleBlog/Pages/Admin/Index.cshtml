@@ -1,0 +1,58 @@
+@page "/Admin"
+@model SimpleBlog.Pages.Admin.IndexModel
+@{
+    ViewData["Title"] = "مدیریت نوشته‌ها";
+}
+
+<div class="admin-heading">
+    <div>
+        <p class="eyebrow">پنل مدیریت</p>
+        <h1>نوشته‌ها</h1>
+    </div>
+    <div class="admin-actions">
+        <a asp-page="/Admin/Create" class="btn btn-primary">نوشته تازه</a>
+        <form method="post" asp-page="/Admin/Logout">
+            <button type="submit" class="btn btn-outline-secondary">خروج</button>
+        </form>
+    </div>
+</div>
+
+<div class="table-responsive">
+    <table class="table align-middle">
+        <thead>
+            <tr>
+                <th>عنوان</th>
+                <th>وضعیت</th>
+                <th>به‌روزرسانی</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var post in Model.Posts)
+        {
+            <tr>
+                <td>
+                    <strong>@post.Title</strong>
+                    <div class="text-muted small">@post.Slug</div>
+                </td>
+                <td>
+                    @if (post.IsPublished)
+                    {
+                        <span class="badge text-bg-success">منتشرشده</span>
+                    }
+                    else
+                    {
+                        <span class="badge text-bg-secondary">پیش‌نویس</span>
+                    }
+                </td>
+                <td>@post.UpdatedAtUtc.ToLocalTime().ToString("yyyy/MM/dd HH:mm")</td>
+                <td class="text-nowrap">
+                    <a asp-page="/Admin/Edit" asp-route-id="@post.Id">ویرایش</a>
+                    <span aria-hidden="true"> · </span>
+                    <a asp-page="/Admin/Delete" asp-route-id="@post.Id" class="text-danger">حذف</a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>

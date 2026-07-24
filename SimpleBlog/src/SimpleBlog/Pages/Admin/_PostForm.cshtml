@@ -1,0 +1,32 @@
+@model SimpleBlog.Models.PostInput
+
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="mb-3">
+    <label asp-for="Title" class="form-label"></label>
+    <input asp-for="Title" class="form-control" />
+    <span asp-validation-for="Title" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="Slug" class="form-label"></label>
+    <input asp-for="Slug" class="form-control" dir="ltr" />
+    <span asp-validation-for="Slug" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="Summary" class="form-label"></label>
+    <textarea asp-for="Summary" class="form-control" rows="2"></textarea>
+    <span asp-validation-for="Summary" class="text-danger"></span>
+</div>
+<div class="mb-3">
+    <label asp-for="Content" class="form-label"></label>
+    <textarea asp-for="Content" class="form-control" rows="12"></textarea>
+    <span asp-validation-for="Content" class="text-danger"></span>
+</div>
+<div class="form-check mb-3">
+    <input asp-for="IsPublished" class="form-check-input" />
+    <label asp-for="IsPublished" class="form-check-label"></label>
+</div>
+<div class="mb-3">
+    <label asp-for="PublishedAtUtc" class="form-label"></label>
+    <input asp-for="PublishedAtUtc" class="form-control" />
+    <span asp-validation-for="PublishedAtUtc" class="text-danger"></span>
+</div>

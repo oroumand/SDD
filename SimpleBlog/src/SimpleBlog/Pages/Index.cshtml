@@ -1,0 +1,39 @@
+@page
+@model SimpleBlog.Pages.IndexModel
+@{
+    ViewData["Title"] = "نوشته‌ها";
+}
+
+<section class="hero">
+    <p class="eyebrow">نمونه فصل عملی</p>
+    <h1>وبلاگ ساده با Spec Kit و .NET 10</h1>
+    <p>فقط نوشته‌هایی که منتشر شده‌اند و زمان انتشارشان رسیده است نمایش داده می‌شوند.</p>
+</section>
+
+@if (Model.Posts.Count == 0)
+{
+    <div class="empty-state">هنوز نوشته منتشرشده‌ای وجود ندارد.</div>
+}
+else
+{
+    <div class="post-grid">
+        @foreach (var post in Model.Posts)
+        {
+            <article class="post-card">
+                <time datetime="@post.PublishedAtUtc?.ToString("O")">
+                    @post.PublishedAtUtc?.ToLocalTime().ToString("yyyy/MM/dd")
+                </time>
+                <h2>
+                    <a asp-page="/Posts/Details" asp-route-slug="@post.Slug">@post.Title</a>
+                </h2>
+                @if (!string.IsNullOrWhiteSpace(post.Summary))
+                {
+                    <p>@post.Summary</p>
+                }
+                <a class="read-more" asp-page="/Posts/Details" asp-route-slug="@post.Slug">
+                    ادامه مطلب
+                </a>
+            </article>
+        }
+    </div>
+}

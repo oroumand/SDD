@@ -1,0 +1,18 @@
+@page "/posts/{slug}"
+@model SimpleBlog.Pages.Posts.DetailsModel
+@{
+    ViewData["Title"] = Model.Post.Title;
+}
+
+<article class="post-detail">
+    <p class="eyebrow">نوشته منتشرشده</p>
+    <h1>@Model.Post.Title</h1>
+    <time datetime="@Model.Post.PublishedAtUtc?.ToString("O")">
+        @Model.Post.PublishedAtUtc?.ToLocalTime().ToString("yyyy/MM/dd HH:mm")
+    </time>
+    @if (!string.IsNullOrWhiteSpace(Model.Post.Summary))
+    {
+        <p class="lead">@Model.Post.Summary</p>
+    }
+    <div class="post-content">@Model.Post.Content</div>
+</article>
